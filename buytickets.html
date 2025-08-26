@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buy Tickets – Rascal Flatts Live</title>
+  <link href="https://fonts.googleapis.com/css2?family=Concert+One&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #1a1a1a, #000);
+      font-family: 'Concert One', cursive;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 3rem auto;
+      background: #111;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff5050;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+      color: #ffcccb;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1.5rem;
+      border: none;
+      border-radius: 5px;
+      background: #222;
+      color: white;
+    }
+
+    input[type="checkbox"] {
+      width: auto;
+      margin-right: 0.5rem;
+    }
+
+    .terms {
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    button {
+      background-color: #e50914;
+      color: white;
+      padding: 1rem;
+      width: 100%;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 15px rgba(229, 9, 20, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ff1f1f;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 1rem;
+        padding: 1.5rem;
+      }
+    }
+    .terms-link {
+      color: #ff5050;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎟 Buy Tickets – Rascal Flatts Live</h1>
+
+    <form action="https://script.google.com/macros/s/AKfycbxGtihXYPJ8xdyxIzq1mk4h3O1ruus0cc82F4H0Qfo/exec" method="POST">
+      
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="ticketType">Ticket Type</label>
+      <select id="ticketType" name="ticketType" required>
+        <option value="">-- Select --</option>
+        <option value="General Admission">General Admission – $99</option>
+        <option value="VIP">VIP – $250</option>
+        <option value="Meet & Greet">Meet & Greet – $500</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" max="10" required>
+
+      <label for="date">Select Date</label>
+      <select id="date" name="date" required>
+        <option value="">-- Choose --</option>
+        <option value="October 3">October 3</option>
+        <option value="October 4">October 4</option>
+        <option value="Both">Both Dates</option>
+      </select>
+          I agree to the <a href="#" class="terms-link">terms & conditions</a>
+      <div class="terms">
+        <label>
+          <input type="checkbox" required>
+          I agree to the <a href="#" class="terms-link">terms & conditions</a>
+        </label>
+      </div>
+
+      <button type="submit">Buy Now</button>
+    </form>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 Rascal Flatts Fan Club. All rights reserved.
+  </div>
+
+</body>
+</html>
